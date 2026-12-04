@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       model:
-        description: "Model id to build (e.g. rt-ax92u). Leave empty to build all models."
+        description: "Model id to build (rt-ax82u). Leave empty to build all models."
         required: false
         default: ""
         type: string
