@@ -11077,7 +11077,7 @@ start_services(void)
 #endif
 #if defined(RTAX82U) || defined(DSL_AX82U) || defined(GSAX3000) || defined(GSAX5400) || defined(TUFAX5400) || defined(GTAX11000_PRO) || defined(GTAXE16000) || defined(GTAX6000) || defined(GT10) || defined(RTAX82U_V2) || defined(TUFAX5400_V2)
 	start_ledg();
-	start_ledbtn();
+//	start_ledbtn();
 #endif
 #ifdef GTAX6000
 	start_antled();
